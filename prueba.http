@@ -1,0 +1,3 @@
+### Eliminar superhéroe
+### Eliminar superhéroe
+DELETE http://localhost:3000/api/heroes/delete/nombreSuperHeroe/Super%20chica
